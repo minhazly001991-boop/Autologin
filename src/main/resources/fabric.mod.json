@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "autologin",
+  "version": "${version}",
+  "name": "AutoLogin",
+  "description": "Tự động gõ /login khi vào server và tự kết nối lại khi bị ngắt.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.autologin.AutoLogin"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
